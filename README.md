@@ -26,7 +26,7 @@ Nutrition and training PWA built with AI coding agents under test gates: lint, u
 
 `React` `TypeScript` `Firebase` `Vitest` `Playwright`
 
-### [ReleaseLab]
+### [ReleaseLab](https://github.com/JozefKovalcin/releaselab)
 
 DevOps portfolio project exploring CI/CD, Kubernetes, GitOps and secret management.
 
