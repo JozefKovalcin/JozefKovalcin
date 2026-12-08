@@ -1,62 +1,42 @@
 # Jozef Kovalčín
 
-MSc Computer Networks student (TUKE, expected 2027). IT operations background, now building delivery automation: CI/CD pipelines, containerised workloads and GitOps deployments. Networking and security depth from CCNA/ENCOR and applied cryptography work. Currently focused on building Tor and Nym mixnet clients for embedded systems.
+**AI Platform Engineer** building LLM systems that are verifiable, auditable and safe to run.
 
-Based in Prešov, Slovakia. Open to junior DevOps / platform / SRE roles (hybrid Košice, Prešov; remote from Slovakia).
+- Multi-model orchestration with local inference (Ollama) and governed cloud routing (OpenAI Codex)
+- Daily work with AI coding agents (OpenAI Codex, Google Antigravity, GitHub Copilot, Claude) under spec-first, test-gated workflows
+- 6+ years of hands-on infrastructure work: servers, databases, networks, IoT
+- Ing. student in Computer Networks at TU Košice, Google AI Professional Certificate, CCNA
+- Based in Prešov, Slovakia. Open to AI Platform Engineer roles.
 
-## Currently building
+## Featured projects
 
-**[ReleaseLab](https://github.com/JozefKovalcin/releaselab)** — status: work in progress
+### [AI Council](https://github.com/JozefKovalcin/ai-council)
 
-NestJS REST API used as the target workload for a delivery chain: GitLab CI (build, test, image build, registry push), deployment to a local Kubernetes cluster, ArgoCD for GitOps sync, and HashiCorp Vault for secrets. The goal is one working end-to-end path.
+Local-first deliberation engine: several LLMs propose, cross-examine, rebut and synthesise, and every claim must cite verbatim evidence and pass JSON-schema validation. Runs on local Ollama models by default; cloud calls need explicit per-payload approval. Resumable SQLite state machine, live SSE web workspace, GPU benchmarks across 5 local models.
 
-**Verified:** GitHub Actions build, automated HTTP tests, Docker image packaging and artifact upload; local Vault scoped-token secret retrieval and denied-path tests; GitOps update and rollback scripts tested against isolated Git repositories.
+`Python` `FastAPI` `Ollama` `OpenAI Codex` `React 19` `SQLite` `Playwright`
 
-**Configured:** five-stage GitLab pipeline, Kubernetes Deployment and Service, Kustomize overlay, ArgoCD application with automatic sync and self-healing, Vault policy and JWT authentication role.
+### [SportBuddy](https://github.com/JozefKovalcin/sportbuddy-fullstack-ai)
 
-**Still open:** live GitLab CI and registry publishing, GitLab ID token authentication with Vault, ArgoCD sync/self-healing on kind, and deployment/rollback verification through `/version`.
+Activity platform with Gemini-powered search, recommendations and activity creation, built in a team of three.
 
-**[Tor and Nym mixnet clients for embedded systems](https://github.com/JozefKovalcin/Tor-and-NymMixNet-Clients-for-embended-systems)** 
+`Gemini API` `Google APIs` `Prisma` `Docker Compose` `GitHub Actions`
 
-Master thesis. Minimal Tor and Nym mixnet clients targeting constrained embedded environments. 
+### [PrepPulse](https://github.com/JozefKovalcin/workout-progress-tracking-pwa)
 
-## Selected projects
+Nutrition and training PWA built with AI coding agents under test gates: lint, unit, E2E and Firestore security-rule tests, with CI on every push.
 
-**[Bio-Token-Auth-FIDO2](https://github.com/JozefKovalcin/Bio-Token-Auth-FIDO2)** · TypeScript, Kotlin, Next.js, PostgreSQL
+`React` `TypeScript` `Firebase` `Vitest` `Playwright`
 
-Multi-factor authentication prototype: FIDO2/WebAuthn with YubiKey, TOTP and Android biometrics. Covers credential lifecycle, attestation flows and integrating a second factor into an application.
+### [Tor Client for Embedded Systems](https://github.com/JozefKovalcin/Tor-Client-for-embedded-systems)
 
-**[secure-file-transfer-sake](https://github.com/JozefKovalcin/secure-file-transfer-sake)** · C, sockets
+Custom Yocto images, a Go device agent and a .NET manager with pinned-TLS USB pairing. Both images passed all nine physical-hardware tests.
 
-Bachelor thesis, 2025. Encrypted TCP file transfer using a SAKE-inspired authenticated key exchange, Argon2 derivation, ChaCha20-Poly1305 and key rotation. Companion repository [secure-file-transfer-x25519-baseline](https://github.com/JozefKovalcin/secure-file-transfer-x25519-baseline) is the simpler v1 used as a comparison baseline.
+`Yocto` `Go` `C#` `TLS`
 
-**[sportbuddy-fullstack-ai](https://github.com/JozefKovalcin/sportbuddy-fullstack-ai)** · TypeScript, Next.js, PostgreSQL, Prisma, Docker
+## Toolbox
 
-Team project for organising local sports activities. Dockerised local stack, AI-assisted search and activity creation. Top 20 at Živé IT projekty 2026.
-
-**[workout-progress-tracking-pwa](https://github.com/JozefKovalcin/workout-progress-tracking-pwa)** · TypeScript, Vite, Playwright, Firebase
-
-PWA with offline support, automated tests and documented local/cloud workflows.
-
-## Skills
-
-- **Delivery:** Git, GitHub Actions, Docker, Docker Compose, Bash; GitLab CI, Kubernetes, ArgoCD and Vault in the ReleaseLab lab, with validation status above
-- **Networking:** TCP/IP, routing, switching, CCNA
-- **Security:** authentication flows, FIDO2/WebAuthn, key exchange, encryption, secret handling
-- **Systems:** Linux, Windows Server, C, sockets, troubleshooting
-- **Web and data:** TypeScript, React, Next.js, PostgreSQL, SQL, Prisma
-
-## Certification
-
-Cisco Certified Network Associate (CCNA), February 2025
-
-## Course
-
-Cisco Enterprise ENCOR (350-401), February 2026
-
-## Notes on the crypto projects
-
-Both file-transfer repositories are academic work. They document their own cryptographic limitations and have not been independently audited. Treat them as implementation exercises, not as libraries to build on.
+`LLM orchestration` `Ollama` `Gemini API` `OpenAI Codex` `Python` `FastAPI` `TypeScript` `React` `Go` `Docker` `GitHub Actions` `Linux` `SQL`
 
 ## Contact
 
