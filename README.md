@@ -1,24 +1,22 @@
-# Jozef Kovalčín
+Jozef Kovalčín
 
-**AI Platform Engineer** building LLM systems that are verifiable, auditable and safe to run.
+AI Engineering | Software Development | IT Infrastructure
 
-- Multi-model orchestration with local inference (Ollama) and governed cloud routing (OpenAI Codex)
-- Daily work with AI coding agents (OpenAI Codex, Google Antigravity, GitHub Copilot, Claude) under spec-first, test-gated workflows
-- 6+ years of hands-on infrastructure work: servers, databases, networks, IoT
-- Ing. student in Computer Networks at TU Košice, Google AI Professional Certificate, CCNA
-- Based in Prešov, Slovakia. Open to AI Platform Engineer roles.
+Computer Science graduate and Master's student at the Technical University of Košice, focused on LLM-powered applications, local inference, software reliability and secure systems.
+My background combines over six years of professional IT infrastructure experience with hands-on software engineering projects.
+Based in Prešov, Slovakia. Open to AI Platform Engineer roles.
 
 ## Featured projects
 
 ### [AI Council](https://github.com/JozefKovalcin/ai-council)
 
-Local-first deliberation engine: several LLMs propose, cross-examine, rebut and synthesise, and every claim must cite verbatim evidence and pass JSON-schema validation. Runs on local Ollama models by default; cloud calls need explicit per-payload approval. Resumable SQLite state machine, live SSE web workspace, GPU benchmarks across 5 local models.
+Multi-model LLM orchestration with local inference, structured output validation and controlled cloud execution. Runs on local Ollama models by default. Resumable SQLite state machine, live SSE web workspace, GPU benchmarks across 5 local models.
 
 `Python` `FastAPI` `Ollama` `OpenAI Codex` `React 19` `SQLite` `Playwright`
 
 ### [SportBuddy](https://github.com/JozefKovalcin/sportbuddy-fullstack-ai)
 
-Activity platform with Gemini-powered search, recommendations and activity creation, built in a team of three.
+Gemini-powered activity platform. Top 20 at Živé IT projekty 2026.
 
 `Gemini API` `Google APIs` `Prisma` `Docker Compose` `GitHub Actions`
 
@@ -27,6 +25,10 @@ Activity platform with Gemini-powered search, recommendations and activity creat
 Nutrition and training PWA built with AI coding agents under test gates: lint, unit, E2E and Firestore security-rule tests, with CI on every push.
 
 `React` `TypeScript` `Firebase` `Vitest` `Playwright`
+
+### [ReleaseLab]
+
+DevOps portfolio project exploring CI/CD, Kubernetes, GitOps and secret management.
 
 ### [Tor Client for Embedded Systems](https://github.com/JozefKovalcin/Tor-Client-for-embedded-systems)
 
