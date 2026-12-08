@@ -1,4 +1,4 @@
-Jozef Kovalčín
+## Jozef Kovalčín
 
 AI Engineering | Software Development | IT Infrastructure
 
